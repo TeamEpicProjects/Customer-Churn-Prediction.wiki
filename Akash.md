@@ -61,7 +61,7 @@
 |15|total_intl_minutes|4245 non-null|float64|Total number of international calling minutes|12.2| 
 |16|total_intl_calls|4237 non-null|float64|Total number of international calls|5.0| 
 |17|total_intl_charge|4220 non-null|float64|Total cost for international calls|3.29| 
-|18|number_customer_service_calls|4247 non-null|float64|Number of calls placed to Customer.Service|1.0| 
+|18|number_customer_service_calls|4247 non-null|float64|Number of calls placed to Customer Service|1.0| 
 |19|churn|4228 non-null|object|Whether customer will continue or not|no| 
 
 
