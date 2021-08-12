@@ -1,4 +1,4 @@
-#          Column           Non-Null Count  Data type      Description                                             Example
+1. #          Column           Non-Null Count  Data type      Description                                             Example
 ###  0   CustomerID         4687 non-null    object       Unique no for each customer.                             5196-WPYOW	
 ###  1   Count              4691 non-null   float64       No. of account with one id                               1.0
 ###  2   Country            4708 non-null   object        Country where Customer lives                             United States
