@@ -1,4 +1,4 @@
-## Customer Churn Data Dictionary
+## Customer Churn Data Dictionary(Day-1)
 ###  0   CustomerID  
      * Unique Id given to every customer       
      * Data Type-object
