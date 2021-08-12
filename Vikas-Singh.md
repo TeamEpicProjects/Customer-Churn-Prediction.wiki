@@ -1,5 +1,5 @@
-## Customer Churn Data Dictionary(Day-1)
-###  0   CustomerID  
+## TelcoCustomerChurn Data Dictionary(Day-1)
+###  0   Customer ID  
      * Unique Id given to every customer       
      * Data Type-object
      * Eg-5196-WPYOW	 
