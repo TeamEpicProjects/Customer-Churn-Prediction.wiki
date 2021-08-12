@@ -4,7 +4,7 @@ It has following features:
 ***
 
 * CustomerID: The unique id of each customer. 
-* Count: No of customers for each customer id, that is always 1.
+* Count: A value used in reporting/dashboarding to sum up the number of customers in a filtered set.
 * Country: Country of the customer.
 * State: State of the customer.
 * City : City of the customer.
@@ -20,8 +20,8 @@ It has following features:
 * Phone Service: Whether the customer has landline service.
 * Multiple Lines: If the customer has landline, then whether there multiple lines for landline or not.
 * Internet Service: Customer’s internet service provider.
-* Online Security: Whether the customer has online security of their device or not.
-* Online Backup: Whether the customer has online backup of their device data or not.
+* Online Security: Whether the customer has company online security service or not.
+* Online Backup: Whether the customer has company online backup services or not.
 * Device Protection: Whether customer has a device protection or not.
 * Tech Support: Whether the customer has technical support service or not.
 * Streaming TV: Whether the customer has streaming TV or not.
