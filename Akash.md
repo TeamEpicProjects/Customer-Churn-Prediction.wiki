@@ -6,7 +6,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |0|CustomerID|4687 non-null|object|Unique no for each customer|5196-WPYOW| 
 |1|Count |4691 non-null|float64|No. of account with one id|1.0| 
-|2|Country |4708 non-null|object|Unique no for each customer| United States| 
+|2|Country |4708 non-null|object|Country where Customer lives| United States| 
 |3|State |4715 non-null|object|State where Customer lives|California| 
 |4|City |4688 non-null|object|City where Customer lives|Los Angeles| 
 |5|Zip Code|4698 non-null|float64| Zip-code of Customer place|93446.0| 
