@@ -4,7 +4,7 @@ It has following features:
 ***
 
 * CustomerID: The unique id of each customer. 
-* Count: A value used in reporting/dashboarding to sum up the number of customers in a filtered set.
+* Count: 
 * Country: Country of the customer.
 * State: State of the customer.
 * City : City of the customer.
@@ -27,7 +27,7 @@ It has following features:
 * Streaming TV: Whether the customer has streaming TV or not.
 * Streaming Movies: Whether the customer has Streaming Services (OTT) activated or not.
 * Contract: The contract term of the customer (Month-to-month, One year, Two year).
-* Paperless Billing: Whether customer do paper billing or not.
+* Paperless Billing: Whether customer do paperless billing or not.
 * Payment Method: The customer’s payment method (Electronic check, Mailed check, Bank transfer (automatic), Credit card (automatic)).
 * Monthly Charges: The monthly charges of the customer's last/current plan.
 * Total Charges: The total charges of the customer's last/current plan.
