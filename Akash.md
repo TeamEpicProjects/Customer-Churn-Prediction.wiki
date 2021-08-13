@@ -43,7 +43,7 @@
 
 ||Column|Non-Null Count|Data type|Description|Example|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|0|state|4232 non-null|object|State postal code where customer lives|NJ| 
+|0|state|4232 non-null|object|State where customer lives|NJ| 
 |1|account_length|4216 non-null|float64|No. of days account remains active|137.0| 
 |2|area_code|4234 non-null|object|The three-digit area code of customer’s phone number|area_code_415| 
 |3|international_plan|4250 non-null|object|Whether international calling plan included or not|No| 
