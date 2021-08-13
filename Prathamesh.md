@@ -1,10 +1,11 @@
 # Dataset 1
 ***
 ## [Telco Customer Churn](https://github.com/TeamEpicProjects/Customer-Churn-Prediction.wiki.git)
-***
+
 ## **Data Exploration**
 *Data exploration helps create a more straightforward view of datasets rather than pouring over thousands of figures in unstructured data.* 
  Here is the **Data dictionary** for Telco Customer Churn - dataset 1.
+***
 **S. No.**|	**Column Name** | **Definition** | **Data type** | **Possible values** | **Required?** |
 ----- | ----------- | ------------ | ------------ | ------------------ | ---------------- |
 1 |	CustomerID |	Unique Id given to every customer |	object |	5196-WPYOW, 8189-HBVRW |	No|
