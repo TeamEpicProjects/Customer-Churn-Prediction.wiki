@@ -1,6 +1,6 @@
 # Data-1 
 ## (TelcoCustomerChurn.csv)
-## Data Dictionary
+## Data Dictionary (Total observations - 4719)
 
 ||Column|Non-Null Count|Data type|Description|Example|
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -22,19 +22,19 @@
 |15|Multiple Lines|4696 non-null|object|Using multiple line or single line|Single| 
 |16|Internet Service|4692 non-null|object|Is Net services included and way of providing net|Fiber optic| 
 |17|Online Security|4674 non-null|object|Customer is protected against online threat or not|Yes| 
-|18|Online Backup|4714 non-null|object|Online Backup is provided to customer or not|No| 
-|19|Device Protection|4711 non-null|object|Device Protection is covered for customer or not|Yes| 
+|18|Online Backup|4714 non-null|object|Device backup service |No| 
+|19|Device Protection|4711 non-null|object|Physical Damages covered|Yes| 
 |20|Tech Support|4695 non-null|object|Tech support is provided to customer or not|Yes| 
 |21|Streaming TV|4686 non-null|object|Whether TV Subscription included or not|No| 
 |22|Streaming Movies|4688 non-null|object|Whether Movies Subscription included or not|Yes| 
 |23|Contract |4672 non-null|object|Validity of Plan taken by customer|1 month| 
-|24|Paperless Billing|4694 non-null|object|Whether mode of payment was paperless or not|No| 
-|25|Payment Method|4717 non-null|object|Payment method used by customer|Credit Card|
-|26|Monthly Charges|4714 non-null|float64 |Monthly charges customer is paying|70|
+|24|Paperless Billing|4694 non-null|object|Whether Billing was paperless|No| 
+|25|Payment Method|4717 non-null|object|Mode of payment|Credit Card|
+|26|Monthly Charges|4714 non-null|float64 |Monthly plan charges|70|
 |27|Total Charges|4704 non-null|object|Total Payment made by customer from starting till date|4350|
-|28|CLTV |4692 non-null|float64 |Average Revenue generated from customer of entire life|6580|
-|29|Churn Reason|1261 non-null|object|Reason for continuing or disconnecting the services|Limited range of services|
-|30|Churn Value|4693 non-null|float64 |Whether customer will continue or not|1.0|
+|28|CLTV |4692 non-null|float64 |Average Revenue generated from customer during entire lifetime of their account|6580|
+|29|Churn Reason|1261 non-null|object|Reason for discontinuing the services|Limited range of services|
+|30|Churn Value|4693 non-null|float64 |Customer Churn|1.0|
 
 # Data-2 
 ## (ChurnTrainDataset.csv)
