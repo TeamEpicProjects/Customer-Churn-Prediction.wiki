@@ -15,13 +15,13 @@
 |8|Longitude |4685 non-null|float64|Geographical coordinates of Customer place in X-axis|-120.728341| 
 |9|Gender |4698 non-null|object|Customer Gender|Male| 
 |10|Senior Citizen|4711 non-null|object|Whether customer is a senior citizen|Yes| 
-|11|Partner|4678 non-null|object|Is customer Partner using it or not|Yes| 
-|12|Dependents|4672 non-null|object|Is customer dependents using it or not|No| 
+|11|Partner|4678 non-null|object|Relationship status of the customer|Yes| 
+|12|Dependents|4672 non-null|object|Whether his family members are dependent on him for income source|No| 
 |13|Tenure Months|4704  non-null|float64 |For how long customer is using the services(months)|15| 
-|14|Phone Service|4692 non-null|object|Phone services included or not|Yes| 
-|15|Multiple Lines|4696 non-null|object|Using multiple line or single line|Single| 
-|16|Internet Service|4692 non-null|object|Is Net services included and way of providing net|Fiber optic| 
-|17|Online Security|4674 non-null|object|Customer is protected against online threat or not|Yes| 
+|14|Phone Service|4692 non-null|object|Device care services|Yes| 
+|15|Multiple Lines|4696 non-null|object|Single/Multiple connections|Single| 
+|16|Internet Service|4692 non-null|object|Is Net services included and mode of Internet Connectivity|Fiber optic| 
+|17|Online Security|4674 non-null|object|Protection against online threats|Yes| 
 |18|Online Backup|4714 non-null|object|Device backup service |No| 
 |19|Device Protection|4711 non-null|object|Physical Damages covered|Yes| 
 |20|Tech Support|4695 non-null|object|Tech support is provided to customer or not|Yes| 
