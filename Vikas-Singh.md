@@ -132,7 +132,7 @@
      * Eg-NJ
 ###  1   account_length                    
      * Data Type-float64
-     * Eg-
+     * Eg-107.0
 ###  2   area_code 
      * Areacode of customer place                       
      * Data Type-object
@@ -187,19 +187,19 @@
      * Eg-13$
 ###  15  total_intl_minutes 
      *Total number of international minute used by customer                 
-     *float64
+     * float64
      * Eg-13
 ###  16  total_intl_calls 
-     *Total number of international of calls made by customer                       
-     *float64
+     * Total number of international of calls made by customer                       
+     * float64
      * Eg-3
 ###  17  total_intl_charge 
      * Total charges paid by customerfor international call                
-     *float64`
+     * float64`
      * Eg-$$
 ###  18  number_customer_service_calls   
-     *Total Number of calls made by customer to customer care for services  
-     *float64
+     * Total Number of calls made by customer to customer care for services  
+     * float64
      * Eg-1 
 ###  19  churn                            
      * Whether customer  continued with the services or discontinued it       
