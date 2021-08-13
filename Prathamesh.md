@@ -46,6 +46,7 @@
 
 ### **Data Dictionary**
 
+
 |**_`S. No`_.**|	**_`Column Name`_** |	****_`Definition`_**** |	**_`data_type`_** |	**_`Possible Values`_** |
 |--------	| ----------------- 	| ----------------- 	| ----------------- | ----------------- |
 |0|	state |	State where the customer lives |	object |	OH', 'NJ', 'OK', 'MA', 'MO', 'LA', 'WV', 'IN', 'RI', 'IA', 'MT', NY', 'ID', 'VA', 'TX', 'FL', 'CO', 'AZ', 'SC', 'WY', 'HI', 'NH', 'AK', 'GA', 'MD', 'AR', 'WI', 'OR', 'MI', 'DE', 'UT', 'CA', 'SD',  'NC', 'WA', 'MN', 'NM', 'NV', 'DC', 'VT', 'KY', 'ME', 'MS', 'AL', 'NE', 'KS', `nan`, 'TN', 'IL', 'PA', 'CT', 'ND' |
