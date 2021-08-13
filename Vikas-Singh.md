@@ -1,4 +1,4 @@
-## TelcoCustomerChurn Data Dictionary(Day-1)
+## Telco_Customer_Churn_data_Set_1 Data Dictionary(Day-1)
 ###  0   Customer ID  
      * Unique Id given to every customer       
      * Data Type-object
@@ -123,3 +123,85 @@
      * Whether customer  continued with the services or discontinued it       
      * Data Type-float64
      * Eg-1.0(In case customer discontinued it with the services)
+
+## Churn_train_data_set_2 data dictionary(DSay-1)
+
+### 0   state 
+     * State where customer lives                             
+     * Data Type-object
+     * Eg-NJ
+###  1   account_length                    
+     * Data Type-float64
+     * Eg-
+###  2   area_code 
+     * Areacode of customer place                       
+     * Data Type-object
+     * Eg-area_code_415	 
+###  3   international_plan  
+     * Whether international plan included or not              
+     * Data Type-object 
+     * Eg-Yes(If included)
+###  4   voice_mail_plan 
+     * Whether customer can send voice mail or not               
+     * Data Type-object 
+     * Eg-Yes(If included)
+###  5   number_vmail_messages    
+     * Number of voive mail send by customer      
+     * Data Type-float64
+     * Eg-23
+###  6   total_day_minutes 
+     * Number of minute used by customer in a day                
+     * Data Type-float64
+     * Eg-163
+###  7   total_day_calls
+     * Number of calls made by customer in a day                 
+     * float64
+     * Eg-121
+###  8   total_day_charge 
+     * Total telecommunication bill for a day               
+     * float64
+     * Eg-27$
+###  9   total_eve_minute
+     * Number of minute used by customer in evening time                 
+     * float64
+     *  Eg-195
+###  10  total_eve_calls   
+     * Number of calls made by customer in evening                
+     * float64
+     * Eg-103
+###  11  total_eve_charge   
+     * Total telecommunication bill for evening time              
+     * float64
+     * Eg-17$
+###  12  total_night_minutes 
+     * Number of minute used by customer in night time              
+     * float64
+     * Eg-168
+###  13  total_night_calls  
+     * Number of calls made by customer in night              
+     * float64
+     * Eg-101
+###  14  total_night_charge 
+     * Total telecommunication bill for night time              
+     * float64
+     * Eg-13$
+###  15  total_intl_minutes 
+     *Total number of international minute used by customer                 
+     *float64
+     * Eg-13
+###  16  total_intl_calls 
+     *Total number of international of calls made by customer                       
+     *float64
+     * Eg-3
+###  17  total_intl_charge 
+     * Total charges paid by customerfor international call                
+     *float64`
+     * Eg-$$
+###  18  number_customer_service_calls   
+     *Total Number of calls made by customer to customer care for services  
+     *float64
+     * Eg-1 
+###  19  churn                            
+     * Whether customer  continued with the services or discontinued it       
+     * Data Type-object 
+     * Eg-1.0(In case customer discontinued it with the services) 
