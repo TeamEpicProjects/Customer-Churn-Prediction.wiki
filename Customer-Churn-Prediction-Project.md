@@ -23,7 +23,11 @@ This dataset is abstracted from Kaggle which is an open-source community for Dat
 | **Heroku** | Cloud Platform used for deploying data models |
 
 # **Process Flow**
-> **1. Data Dictionary**: It explains each feature's information and its relevance to the domain.
-> **2. IDA**: We performed initial data analysis to summarize and visualize the data at different levels.
-> **3. EDA**: Exploratory data analysis was performed to gain useful insights from the data by summarizing their main characteristics through statistical graphs and various data visualization methods.
-> **4. Data Preparation**: It  
+*  **1. Data Dictionary**: It explains each feature's information and its relevance to the domain.
+*  **2. IDA**: We performed initial data analysis to summarize and visualize the data at different levels.
+*  **3. EDA**: Exploratory data analysis was performed to gain useful insights from the data by summarizing their main characteristics through statistical graphs and various data visualization methods.
+*  **4. Data Preparation**: In this step, we handled all the missing values through a statistical approach. Also, due importance was given to the outliers present inside the data. At last, we performed data standardization for continuous features to get the data ready for model building.
+*  **5. Data Modeling**: Once all the above steps are carried away, the next thing that comes up is to test the data with different classification algorithms. In our case, we have used three classification algorithms which consist of Logistic Regression, Decision Tree, and Random forest. We followed the pipeline approach to fit all models. In this approach, a single pipeline was created for each model testing and each pipeline had been incured with 3 parameters which were performing **PCA** followed by Cross-Validation through **GridSearchCV** and **algorithm** to be used. Random forest was the best fit for this data as it was giving better accuracy and also good evaluation metrics in terms of performance.
+*  **5. Pickling**: Here, the Random forest model was saved as a pickle file. 
+*  **7. API development**: Created an API using Flask. This API can be used by the user to use the built model.
+*  **7. API development**: 
