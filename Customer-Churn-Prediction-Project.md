@@ -22,4 +22,8 @@ This dataset is abstracted from Kaggle which is an open-source community for Dat
 | **Bootstrap** | CSS framework used to create interactive website |
 | **Heroku** | Cloud Platform used for deploying data models |
 
-# Process Flow
+# **Process Flow**
+> **1. Data Dictionary**: It explains each feature's information and its relevance to the domain.
+> **2. IDA**: We performed initial data analysis to summarize and visualize the data at different levels.
+> **3. EDA**: Exploratory data analysis was performed to gain useful insights from the data by summarizing their main characteristics through statistical graphs and various data visualization methods.
+> **4. Data Preparation**: It  
