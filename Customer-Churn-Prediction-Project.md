@@ -24,10 +24,32 @@ This dataset is abstracted from Kaggle which is an open-source community for Dat
 
 # **Process Flow**
 *  **1. Data Dictionary**: It explains each feature's information and its relevance to the domain.
+
 *  **2. IDA**: We performed initial data analysis to summarize and visualize the data at different levels.
+
 *  **3. EDA**: Exploratory data analysis was performed to gain useful insights from the data by summarizing their main characteristics through statistical graphs and various data visualization methods.
+
 *  **4. Data Preparation**: In this step, we handled all the missing values through a statistical approach. Also, due importance was given to the outliers present inside the data. At last, we performed data standardization for continuous features to get the data ready for model building.
-*  **5. Data Modeling**: Once all the above steps are carried away, the next thing that comes up is to test the data with different classification algorithms. In our case, we have used three classification algorithms which consist of Logistic Regression, Decision Tree, and Random forest. We followed the pipeline approach to fit all models. In this approach, a single pipeline was created for each model testing and each pipeline had been incured with 3 parameters which were performing **PCA** followed by Cross-Validation through **GridSearchCV** and **algorithm** to be used. Random forest was the best fit for this data as it was giving better accuracy and also good evaluation metrics in terms of performance.
-*  **5. Pickling**: Here, the Random forest model was saved as a pickle file. 
+
+*  **5. Data Modeling**: Once all the above steps are carried away, the next thing that comes up is to test the data with different classification algorithms. In our case, we have used three classification algorithms which consist of Logistic Regression, Decision Tree, and Random forest. We followed the pipeline approach to fit all models. In this approach, a single pipeline was created for each model testing and each pipeline had been incurred with 3 parameters which were performing **PCA** followed by Cross-Validation through **GridSearchCV** and **algorithm** to be used. Random forest was the best fit for this data as it was giving better accuracy and also good evaluation metrics in terms of performance.
+
+*  **6. Pickling**: Here, the Random forest model was saved as a pickle file.
+
 *  **7. API development**: Created an API using Flask. This API can be used by the user to use the built model.
-*  **7. API development**: 
+
+*  **8. Data testing**: We have tested the data points individually as well as giving bulk data at a time. The results were performing accurately in terms of their accuracy and other metrics for both cases.
+
+*  **9. UI Development**: UI created using **HTML**,**CSS** & **Bootstrap**.
+
+*  **10. Deployment**: Backend created using flask web framework. In the backend, we have used flask API which is used for managing **HTTP** requests. 
+We used the data input from the user and displayed the results in the front end.
+
+# CLASSIFICATION REPORTS
+Based on the different model testings, we have evaluated their classification reports at two levels"
+*  **1. Training Data**:
+
+![Training Classification report](https://user-images.githubusercontent.com/55407046/132101553-c23d717f-33c7-4dfb-8c8c-d42a5c542718.jpeg)
+
+*  **2. Test Data**:
+
+
