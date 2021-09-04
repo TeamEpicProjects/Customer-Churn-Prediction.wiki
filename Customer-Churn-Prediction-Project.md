@@ -45,7 +45,7 @@ This dataset is abstracted from Kaggle which is an open-source community for Dat
 We used the data input from the user and displayed the results in the front end.
 
 # CLASSIFICATION REPORTS
-Based on the different model testings, we have evaluated their classification reports at training level"
+Based on the different model testing, we have evaluated their classification reports at training level
 *  **Training Data**:
 
 ![Training Classification report](https://user-images.githubusercontent.com/55407046/132101553-c23d717f-33c7-4dfb-8c8c-d42a5c542718.jpeg)
